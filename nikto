@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Теории Вибраций</title>
+    <style>
+        body {
+            background: #0d0d0d;
+            color: #00ffcc;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 20px;
+        }
+        h1 {
+            text-shadow: 0 0 10px #00ffcc;
+        }
+        .theory {
+            background: #111;
+            border: 2px solid #00ffcc;
+            border-radius: 10px;
+            padding: 15px;
+            margin: 20px auto;
+            max-width: 600px;
+        }
+        a {
+            color: #ff00ff;
+            text-decoration: none;
+            font-size: 18px;
+        }
+        a:hover {
+            text-shadow: 0 0 10px #ff00ff;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🔮 Теории Вибраций 🔮</h1>
+    <p>Мы поклоняемся вибрациям и тайным энергиям Вселенной.</p>
+
+    <div class="theory">
+        <h2>Теория Дырявого Носка 🧦</h2>
+        <p>
+            Если в твоём носке есть дырка — значит, энергия уходит.
+            Через эту дыру Вселенная забирает твою удачу и вибрации.
+            Чем больше дыр — тем сильнее связь с космосом.
+        </p>
+    </div>
+
+    <div class="theory">
+        <h2>Теория Шуршащих Пакетов 🛍️</h2>
+        <p>
+            Пакеты шуршат не просто так.
+            Это скрытые сигналы от высших вибраций,
+            предупреждающие нас о важных событиях.
+        </p>
+    </div>
+
+    <div class="theory">
+        <h2>Теория Пропавших Носков 👁️</h2>
+        <p>
+            Носки не теряются.
+            Их забирают вибрационные сущности
+            для поддержания баланса между мирами.
+        </p>
+    </div>
+
+    <h2>Мы поклоняемся вибрациям ⚡</h2>
+    <p>Вибрации — это путь к истине.</p>
+
+    <p>
+        Наш ТГ канал:  
+        <br>
+        <a href="https://t.me/niktovibraci" target="_blank">
+            https://t.me/niktovibraci
+        </a>
+    </p>
+
+</body>
+</html>
